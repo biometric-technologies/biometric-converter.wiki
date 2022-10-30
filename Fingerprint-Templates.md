@@ -6,6 +6,8 @@ algorithms have their native template format that fits the algorithm. Sharing te
 idea, but organizations like ANSI and ISO have nevertheless developed shared template formats, which now have numerous
 implementations.
 
+# Overview of supported formats
+
 ### ANSI/INCITS 378
 
 This Standard specifies a concept and data format for representation of fingerprints using the fundamental notion of

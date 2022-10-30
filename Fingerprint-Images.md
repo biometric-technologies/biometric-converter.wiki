@@ -5,15 +5,11 @@ mobile phone.
 
 # Overview of supported formats
 
-## Abbreviation
-
 | Abbreviation | Explanation                      |
 |--------------|----------------------------------|
 | WSQ          | Wavelet Scalar Quantization      |
 | PNG          | Portable Network Graphics        |
 | JPEG         | Joint Photographic Experts Group |
-
-## Input formats
 
 ### WSQ
 
