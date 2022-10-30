@@ -3,6 +3,11 @@
 Biometric fingerprint images are captured manually rolling them or using fingerprint scanners connected to computer or
 mobile phone.
 
+Image compression technologies can be broadly defined as being either lossless and lossy. Lossless
+formats compress data without losing information. Lossy formats compress data even further with some degree of
+information loss, which helps to keep the data footprint smaller, losing some recognition quality. Selection of a
+compression format intends a trade off between amount of stored data and system reliability.
+
 # Overview of supported formats
 
 | Abbreviation | Explanation                      |
